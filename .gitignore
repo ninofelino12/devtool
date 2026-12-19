@@ -1,0 +1,11 @@
+# binaries
+devtool
+*.exe
+
+# env secrets
+.env
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
